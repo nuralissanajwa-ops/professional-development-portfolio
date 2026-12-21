@@ -7,3 +7,17 @@ Through this portfolio, I hope to:
 1. Enhance my current skills and elevate them to a higher level.
 2. Track my personal growth consistently over time.
 3. Build a broad professional network and share valuable knowledge with the community.
+
+# Assignment 1
+
+### NALI 2026: Project Researcher Interview
+
+An interview video documenting our team's visit to the **New Academia Learning Innovation (NALI 2026)** exhibition.
+
+**Highlights of the video:**
+* **Task Overview:** A brief introduction and explanation of our assignment objectives.
+* **Researcher Interview:** An insightful Q&A session with a project researcher showcasing their innovation.
+* **Team Reflection:** Key takeaways and our personal reflections on the event.
+
+## Video
+https://drive.google.com/file/d/167iQ87-PWb8nOzpTWGw4GGNnDyBtJ3Qz/view?usp=drivesdk
