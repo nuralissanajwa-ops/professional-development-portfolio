@@ -36,5 +36,8 @@ A visual poster created for **Industry Talk 1**, exploring how technical experti
 * **Topic:** *From Developer to CEO - The Perfect Blend of Technology and Business*
 
 ## Poster
-![Poster Industry Talk 1](A1_Group6_NurAlissaNajwaBintiAbdullah_.pdf (1).pdf)
+[View Poster (PDF)](A1_Group6_NurAlissaNajwaBintiAbdullah_.pdf%20(1).pdf)
+
+
+
 
