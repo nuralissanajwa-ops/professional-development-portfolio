@@ -51,8 +51,8 @@ A hands-on lab session focused on computer hardware architecture and teamwork.
 
 ## Lab Session Photo
 ![PC Assemble Lab 1](IMG-20261104-WA0048.jpg)
-![PC Assemble Lab 2](IMG-20261104-WA0048.jpg)
-![PC Assemble Lab 3](IMG-20261104-WA0048.jpg)
-![PC Assemble Lab 4](IMG-20261104-WA0048.jpg)
-![PC Assemble Lab 5](IMG-20261104-WA0048.jpg)
-![PC Assemble Lab 6](IMG-20261104-WA0048.jpg)
+![PC Assemble Lab 2](IMG_20261104_150547.jpg)
+![PC Assemble Lab 3](IMG_20261104_150634.jpg)
+![PC Assemble Lab 4](IMG_20261104_151047.jpg)
+![PC Assemble Lab 5](IMG_20261104_151225.jpg)
+![PC Assemble Lab 6](IMG_20261104_152209.jpg)
