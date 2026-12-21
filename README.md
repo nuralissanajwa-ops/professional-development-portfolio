@@ -36,4 +36,5 @@ A visual poster created for **Industry Talk 1**, exploring how technical experti
 * **Topic:** *From Developer to CEO - The Perfect Blend of Technology and Business*
 
 ## Poster
-[View our poster]()
+![Poster Industry Talk 1](nama-fail-gambar.png)
+
