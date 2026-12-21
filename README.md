@@ -8,6 +8,8 @@ Through this portfolio, I hope to:
 2. Track my personal growth consistently over time.
 3. Build a broad professional network and share valuable knowledge with the community.
 
+---
+
 # Assignment 1
 
 ### NALI 2026: Project Researcher Interview
@@ -20,4 +22,18 @@ An interview video documenting our team's visit to the **New Academia Learning I
 * **Team Reflection:** Key takeaways and our personal reflections on the event.
 
 ## Video
-https://drive.google.com/file/d/167iQ87-PWb8nOzpTWGw4GGNnDyBtJ3Qz/view?usp=drivesdk
+[Watch our video](https://drive.google.com/file/d/167iQ87-PWb8nOzpTWGw4GGNnDyBtJ3Qz/view?usp=drivesdk)
+
+---
+
+# Assignment 2
+
+### Industry Talk 1: Promotional Poster
+
+A visual poster created for **Industry Talk 1**, exploring how technical expertise combines with business strategy in career growth.
+
+* **Speaker:** Assoc. Prof. Dr. Haji Mohamad Hafis Izran bin Ishak
+* **Topic:** *From Developer to CEO - The Perfect Blend of Technology and Business*
+
+## Poster
+[View our poster]()
